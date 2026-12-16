@@ -40,7 +40,7 @@ on:
   workflow_dispatch: ~
   push:
     branches:
-      - main
+      - iCAD
       - releases/**
   pull_request:
     types: [opened, synchronize, reopened, labeled]
